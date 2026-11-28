@@ -20,11 +20,11 @@
 		}
 	],
 	"require": {
-		"php": ">=7.4"
+		"php": ">=8.3"
 	},
 	"require-dev": {
-		"phpunit/phpunit": "~8.5",
-		"mediawiki/mediawiki-codesniffer": "^45",
+		"phpunit/phpunit": "~9.6",
+		"mediawiki/mediawiki-codesniffer": "^52",
 		"ockcyp/covers-validator": "~1.0",
 		"phpstan/phpstan": "^0.12.68",
 		"phpmd/phpmd": "^2.9.1"
